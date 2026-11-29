@@ -3,6 +3,10 @@
 ## Academic prototype
 This package uses a **synthetic, simulated dataset created for this submission** because no university dataset was supplied. It is not an extract from CustomerTech India and must not be represented as real customer data.
 
+## Deployed URL
+https://customerretentionmajorprojectpackage-m9vzazpygmhffwqnwbqgzl.streamlit.app/
+
+
 ## Run locally
 1. Install Python 3.10+.
 2. Double click `RUN_DEMO_WINDOWS.bat`
