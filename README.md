@@ -5,8 +5,8 @@ This package uses a **synthetic, simulated dataset created for this submission**
 
 ## Run locally
 1. Install Python 3.10+.
-2. `pip install -r requirements.txt`
-3. Double click `RUN_DEMO_WINDOWS.bat`
+2. Double click `RUN_DEMO_WINDOWS.bat`
+3. Open http://localhost:8501 if the browser doesn't open automatically.
 
 ## Run with Docker
 `docker build -t customer-retention .`
